@@ -1,0 +1,43 @@
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #121212;
+color: #fff;
+}
+
+
+header {
+padding: 15px;
+background: #1e1e1e;
+}
+
+
+input {
+width: 100%;
+padding: 10px;
+margin-top: 10px;
+border-radius: 5px;
+border: none;
+}
+
+
+#manga-list {
+padding: 15px;
+display: grid;
+grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+gap: 15px;
+}
+
+
+.manga {
+background: #1f1f1f;
+padding: 10px;
+border-radius: 8px;
+cursor: pointer;
+text-align: center;
+}
+
+
+.manga:hover {
+background: #2a2a2a;
+}
